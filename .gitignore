@@ -1,0 +1,56 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+MLenv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model files (VERY IMPORTANT for ML)
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# Data files (optional, depends on project)
+data/
+*.csv
+
+# Docker
+*.tar
+
+# Build files
+dist/
+build/
+*.egg-info/
+
+# Uvicorn / FastAPI
+*.sqlite3
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Misc
+*.swp
